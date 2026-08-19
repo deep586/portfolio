@@ -1,0 +1,394 @@
+FazBoard: an AI-Educational hybrid Teaching & Learning System
+Fawzi BenMessaoud, PH.D.
+Louie Zhu, PH.D.
+Davide Bolchini
+Eliza Ash
+IU School of Informatics and Computing, IUPUI
+fawzbenm@iu.edu
+louiezhu@iu.edu
+dbolchin@iupui.edu
+ebash@iu.edu
+Abstract: FazBoard is a project that integrates a digital canvas with an AI Assistant as an AI
+hybrid system for teaching and learning. This solution leverages the potential of human-AI
+interaction in educational contexts; Systems and approaches in which educational stakeholders and
+AI tools build upon each other’s complementary strengths to achieve educational goals and
+improve outcomes. We will demonstrate how to use an infinite digital canvas with an embedded AI
+Assistant to simulate the teacher’s, individual, and collaborative teaching/learning spaces. This
+session will also show how to integrate teaching/learning materials to provide students 24/7 instant
+responses and access to an AI Teacher Assistant automating the collection of students’ inquiries
+and learning analytics. Results will be used to help adjust the curriculum in terms of substance,
+difficulty, or clarity levels or the instructional methods and style of delivery. This solution is also
+believed to solve the zoom fatigue but more importantly rescue both students and faculty from
+death by Zoom or PowerPoint.
+Keywords: AI Assistant, Digital Canvas, Digital Transformation, Natural Language Processing,
+Machine Learning, Instructional Design.
+Introduction
+With open Ai and so many bot platforms readily available, just about anyone can create a bot. However, to create a
+good one in education is all about the Bot Framework and the design with infused and aligned Functional
+Instructional Design/Technical Instructional Design (FID/TID) to Content Instructional Design/Pedagogical
+Instructional Design (CID/PID) that makes good use of the transfer of learning to the bot since they are not born
+with the same inherently learning brain as humans. In this case any education bot is only as good as its Framework if
+built based on the alignment between the FID, TID, CID, and PID. This alignment and the human-AI hybrid system
+integration in an educational context for example, provides a great tool to adjust the content/curriculum in terms of
+substance, difficulty, or clarity levels (CID) or to the method and style of the delivery (PID), and that is the
+pedagogical strategy of ensuring the learning is taking place or in other words helping students assimilate the
+knowledge.
+
+-- 1 of 12 --
+
+We will demonstrate how our FazBoard integrates intelligence with an AI Assistant as a human-AI hybrid system
+for teaching and learning to leverage the potential of human-AI interaction in educational contexts; Systems and
+approaches in which educational stakeholders and AI tools build upon each other’s complementary strengths to
+achieve educational outcomes and/or improve mutually. Our solution is an Intelligent Learning/Teaching human-AI
+hybrid system that uses an infinite digital canvas with embedded AI Assistant to simulate the teacher’s, individual,
+and collaborative teaching/learning spaces. It integrates teaching/learning materials and provides 24/7 instant
+responses and access to a virtual Teacher Assistant automating the collection of students’ inquiries and learning
+analytics. Results will be used to help adjust the curriculum in terms of substance, difficulty, or clarity levels or the
+methods and style of delivery. This solution is also believed to solve the zoom fatigue but more importantly rescue
+both students and faculty form death by Zoom or PowerPoint.
+Participants will learn about our best practice of building on previously launched EduBots in our Ai and Bots
+Automation class to interact with our online students and how we integrated the use of an infinite digital canvas and
+Ai Cognitive Bots to achieve the following:
+1. 	Provide all students with 24/7 on-demand instant responses, especially to questions that are
+frequently asked by most students (like an FAQ)
+2. 	Act as a first line of teaching/learning assistant to provide the on-demand 24/7 connection to
+the growing number of students taking online classes
+3. 	Automate the collection and analytics of frequently asked questions by students
+4. 	Capture most asked questions by students automatically where we can query and organize all
+questions to make general or class wide announcements with answers/directions/clarifications or adjust
+my CID or PID. In other words, to help adjust the content/curriculum in terms of substance, difficulty
+or clarity levels (CID) or to the method and style of the delivery and that is the pedagogical strategy of
+getting the learning to take place or basically helping students assimilate the knowledge
+5. 	Reduce response time and address belated responses to students, especially with large classes
+6. 	Integrate with all our teaching material in the class or other supplemental learning materials
+from other sources outside the CLMS
+7. 	Provide a fun and engaging personalized messaging experience for our students who as
+growing digital beings would rather text or chat with a conversational bot than pick up the phone to
+call, e-mail, or schedule office hour meetings
+8. 	Students are automatically transferred to live chat with the faculty when they are available if
+our FazBot cannot give them an answer or at any time they wish to message the faculty instead
+9. 	Students do not have to have access to any Ai or Bot platform to use our FazBot and can just
+use any device
+
+-- 2 of 12 --
+
+Rationale and Literature Review
+The strive for excellent education, excellence in research, excellence in advancement and much more is contained in
+what FazBoard is looking to accomplish. The striving for excellent education is at the heart of what FazBoard wants
+to accomplish. With the emergence of COVID-19, and online schooling involving Zoom and other online services,
+FazBoard offers a better solution to keeping teachers and students connected more available options to share work
+and improve understanding and performance. The ability that FazBoard has will allow students to have questions
+answered and the ability to easily work with other students on a more easily manageable schedule and allow teachers
+regularly see student progress and allow teachers to see if adjustments are needed to help students. Excellence in
+research is evident in FazBoard as well. FazBoard is a much-needed improvement in education, especially in the
+time of COVID-19 and online classes. With education at all levels getting moved to online, many different ways of
+online schooling have been used to try to create as close to a real-life classroom setting, but FazBoard gives the
+students and teacher and real-life classroom setting. From an operational point of view,
+There has been some research done in the area of enhancing education with the help of online instruction. Diane
+Litman addresses the differences between human and computer tutoring in her article “Natural Language Processing
+for Enhancing Teaching and Learning”, she states that, “it has been shown that students working one-on-one with
+human tutors often score higher than students working with computer tutors, with both typically scoring higher than
+students working on the same topic in classrooms (VanLehn 2011). One major difference between human tutors and
+current computer tutors is that only human tutors participate in unconstrained natural language dialogue with
+students, which has led to the conjecture that human tutoring might be so effective because of its use of dialogue”
+(Litman). While this is a concern, FazBoard addresses this with the AI bot that functions as a TA. The AI bot is
+designed to be able to answer any question related to the course and gives real responses based on the questions that
+are asked. As well as being to answer questions without automated responses, the AI bot learns as the students learn.
+The bot is given a base set of knowledge that is required to help students, but as more and more questions are asked,
+the bot becomes smarter and smarter learning with the students. Litman expands on this idea, “researchers have
+developed systems that play the role of student peers rather than expert tutors (Kersey et al. 2009). There has also
+been interest in going beyond one-on-one computer-student conversational interaction, by not only enabling
+human-machine but also improving human-human communication. Dialogue agents have been used to facilitate a
+student’s dialogue with other human students as in computer supported collaborated learning” (Litman). FazBoard
+however gives the students both the role of a student peer as well as the role of an expert tutor. But not only is
+FazBoard beneficial to students, but teachers as well. Litman talks about how the NLP (Natural Language
+Processing) is being used for teachers, “primarily with teachers in mind, NLP is being used to try to automate tasks
+that traditionally have required manual effort, e.g., creating curriculum or assessment materials” (Litman). FazBoard
+allows students to not have to wait for teacher responses, the AI bot acts as the teacher in the setting allowing
+teachers and students to be more productive.
+The new way of online classes makes the presentation of information more complicated than it needs to be. Toshio
+Okamoto and Mizue Kayama address this, “the knowledge management in educational context is defined as follows:
+‘the systematic process of finding, selecting, organizing, distilling, and presenting information in a way that
+improves a learner's comprehension and/or ability to fulfill his/her current learning objectives.’ The information of
+learning entity contains the expressed knowledge by learners. This overt knowledge can be represented by natural
+language as verbal information” (Okamoto). FazBoard makes this process easier with a more accessible way to
+presenting information. The ability to see what everyone is working on through FazBoard will improve a learner’s
+ability to fulfill his/her learning objectives. This also eliminates time being wasted on sharing screens and
+connecting and moving cameras that could be being used on projects and questions.
+Sedigheh Shakib Kotamjani explains why the use of artificial intelligence, which FazBoard uses, can be beneficial
+in education, especially higher-level education. “Higher education is fundamentally associated with advances in
+innovative technologies and high computational capacities of intelligent machines. Hence, the developments in the
+field of artificial intelligence provides new opportunities and challenges for teaching and learning in the context of
+higher education; moreover, artificial intelligence has the potential to make effective changes in the core design of
+institutions in higher education…to date, in higher education, students are placed in the center of challenges for
+learning and teaching. Human-AI interaction is considered as a kind of solution or collaboration that can assist the
+disabled people around the world. Therefore, these technologies can inspire people to take advantage of AI in higher
+
+-- 3 of 12 --
+
+education. It can motivate learners and teachers to be more engaged in the learning and teaching process”
+(Kotamjani). This is what the goal of education should be, to have the learners and teachers engaged in the learning
+process. FazBoard wants to bring that back in this world of COVID-19 and online classes, it is so easy to lose touch
+with the learning process. Students through FazBoard can get back into the feel of a classroom with the students and
+teachers present. With FazBoard changes to online schooling can be made for the better that will keep students
+engaged and a part of a true learning process. Kotamjani says, “innovation in education is not just a matter of putting
+more technology into more classrooms; it is about changing approaches to teaching so that students acquire the skills
+they need to thrive in competitive global economies (Schleicher, 2012)” (Kotamjani). But more than just
+reconnecting students with the learning process, FazBoard and artificial intelligence can improve instruction. “In
+educational system, the educational goals can be better achieved and managed by artificial intelligence (AI). By
+using AI instructors can analyze students in a class and recognize who is a slow learner to understand the topics. If
+student has some weaknesses in some areas or he/she fails to understand few topics consequently AI analysis would
+showcase this report to lecturer or parents, then appropriate action can be taken by lecturer to scaffold learning… AI
+can assist lecturers in terms of homework. For instance, Coursera, which acts as an enormous open online course
+provider, evaluates students’ responses to a problem. As Coursera found that a large number of students submitted
+the incorrect answer to a homework, the teacher is alerted through the system and the system gives prospective
+students a message to offer clues to the right answer. This AI system contributes to provide explanation of courses,
+and to ensure that all students are building the same conceptual basis” (Kotamjani). Kotamjani also address five
+tools that will shape AI in education that FazBoard focuses on as well: “Artificial Intelligence Can Automate
+Grading in Educational Context, Students Could Receive Supplementary Support from AI Tutors, AI programs Can
+Give Students and Lecturers a Constructive Feedback, AI Can Alter the Role of Teachers, AI Makes the Process of
+Trial-and-Error Learning Less Daunting” (Kotamjani). FazBoard focuses on these five tools. The AI Bot can
+automate the grading and let students know what assignments are missing, students can ask the AI bot questions if
+the teacher is unavailable as well as give immediate feedback, and finally the AI bot is designed to act as the teacher
+when the teacher is unavailable.
+FazBoard takes the positives of other services used for online classes and makes them better while also addressing
+the weaknesses. This has allowed for advancement in education. With FazBoard, more advancements in education
+are now possible with the ability to share work with anyone without having to waste time waiting for everyone
+involved to be available. This ability will allow for students to work by themselves when other students are
+unavailable, with the AI bot acting as a TA, students can have questions answered without having to wait on a
+teacher’s availability/response, as well as allow teachers to see what students are working on much easier without
+have to “grant access” or “share screens” so everyone can see it.
+Student success is at the heart of education and FazBoard. COVID-19 put students at a disadvantage due to the
+inability to learn in a classroom environment, asking students to be productive, focused, and excel in an environment
+that was difficult to do so. FazBoard will allow students to be productive, focused and excel because of what
+FazBoard offers education. Students and teachers can stay connected much easier through FazBoard, due to
+FazBoard’s ability to see everyone’s work. FazBoard offers a place where students can meet without needing their
+teacher and still be productive and have their questions answered. It will offer a new opportunity for students to
+reach their full academic potential, in a situation where there are many obstacles that students are continuing to face
+and still are expected to maintain the same level of academic production despite not currently have the tools to
+realistically reach that potential.
+FazBoard Applied in Teaching and Learning
+We used the Knowledge Departed & Knowledge Assimilated (KDKA) Instructional Design (ID) model to create
+and test the use of an infinite digital canvas to simulate the teacher’s, individual learner, and collaborative learning
+spaces. The overall design focused on leveraging the use of active learning pedagogy and the KDKA model
+approaches to teaching and learning in the context of knowledge departed (KD) from the instructor’s side and
+knowledge assimilated (KA) on the learner’s side. This model affirms that the two sides are interdependent at every
+stage in the design, development, and implementation of curriculum, including e-learning content. It is based on the
+concept that every teaching activity is a learning activity but not every learning activity is a teaching activity. Hence,
+placing the focus more on learning instead of teaching and engaging students through active learning using the
+FazBoard.
+
+-- 4 of 12 --
+
+Data Analysis
+To measure the efficacy of the Fazboard hybrid teaching & learning system in action, we collected both qualitative
+and quantitative survey data from 39 university students who utilized the pilot system for 16 weeks (one academic
+semester). The pilot provided each student in 3 classes access to Fazboard's three key infinite canvas learning
+spaces: teacher's space, individual learner space, and collaborative learning space. In addition to these canvases, the
+students were given access to the integrated AI bot as a teaching assistant. At the end of the pilot, the students were
+surveyed to determine the effectiveness of the infinite canvas learning space and artificial intelligence teaching
+assistant in achieving learning objectives.
+Quantitatively, the student's feedback was used to determine whether the integrated AI assistant could successfully
+act as the first line of defense in teaching/learning to provide them with on-demand connection & queries about their
+courses and consequently improve teacher/student communication. Among the 39 students surveyed, 36 participated
+in this query. The responses were set on a 7-point Likert scale ranging from strongly agree to strongly disagree.
+30.56% of the participants answered that they strongly agree, 47.22% agree, 13.89% somewhat agree, 5.56% neither
+agree nor disagree, and 2.78% disagree.
+Figure 1 The FazBoard with an integrated AI agent can act as first line of defense in teaching/learning
+to provide students with on-demand connection and queries about the course and improve the
+teacher /students communication?
+
+-- 5 of 12 --
+
+Furthermore, a 5-point Likert scale ranging from a great deal to none at all was used to assess to what extent the
+participants thought FazBoard makes collaborative learning more beneficial and students working in groups more
+engaging and interactive in comparison to other tools. The results show that among the 36 participant responses,
+33.33% chose a great deal, 38.89% selected a lot, and the remaining 27.78% answered a moderate amount.
+Figure 2 To what extent do you think the Fazboard makes collaborative learning more beneficial and students
+working in groups more engaging and interactive in comparison to other tools?
+Ultimately, when asked whether they think the FazBoard could provide a much better teaching-learning experience
+than Zoom, 30 of the 37 students (81.08%) responded yes; they believe Fazboard could provide improved learning
+and teaching experience compared to Zoom.
+Figure 3 Do you think the FazBoard could provide a much better learning and teaching experience than Zoom?
+
+-- 6 of 12 --
+
+When prompted to provide pros and cons of using the FazBoard integrated teaching-learning system, respondents
+highlighted the collaborativeness and customizability of the three board spaces along with benefits of the integrated
+AI bot teaching assistant. After participating in the semester-long pilot program, respondents' sentiment toward
+FazBoard was that it is "great having a collaborative learning space where everyone can share something" & have
+the "opportunity to work collaboratively". They attributed greater synchronous and asynchronous collaboration to
+having more visibility and "various activities going on with different groups" with the ability to "monitor it from
+afar". Other respondents highlighted the customizability of the teaching-learning spaces noting that the system is
+"quite advanced" lending itself to more significant opportunities for integration and custom workspaces that reflect
+applicable projects. Regarding the integrated teaching assistant AI bot, participants found it helpful with homework,
+clarification on assignments, deliverables, grading criteria, and rubrics. Ultimately respondents believed that the
+overall system provides an alternative to Zoom and/or similar applications, which consequently can limit or
+eliminate the aforementioned "Zoom fatigue".
+Results
+By using the KDKA model and digital affordances of the courseware in the Learning Management System (LMS)
+Canvas the focus was placed on embedding active learning pedagogy and the KDKA instructional design concepts,
+which includes analyzing learners’ background information, identifying types of content knowledge, constructing
+intended learning outcomes, designing interactive teaching and learning activities, and developing the evaluation
+and fitting assessments aligned with the appropriate students’ deliverables. An AI TA assistant prototype was added
+to facilitate the active learning and addressing the lack of connectedness and belated responses to students’ inquiries
+with 24/7 on-demand instant responses. The following are the examples of the 3 simulate spaces; the teacher’s,
+individual learner, and collaborative learning using the designed KDKA templates for each space:
+Teacher’s Space:
+
+-- 7 of 12 --
+
+Group’s learning Space (Always viewable to teacher)
+Individual Learner’s Space (Always viewable to teacher)
+
+-- 8 of 12 --
+
+This initial design was tested in 3 classes and the survey of 17 students that used the platform concluded the
+following benefits:
+• Comfort and Immediacy: Reduce students’ anxiety and worries while still asking for an immediate response.
+No more death by Zoom or PowerPoint. Students can feel comfortable and anonymous, as well as confidence
+that they will get the information they seek.
+• Data Quality From Interactions: Unlike teachers FazBot can be aware of all the questions, struggles, and
+learning challenges and solutions or answers provided during the interactions. FazBot can keep track of all
+historical records from all interactions allowing this data to be used for analysis and more learning analytics to
+improve learning outcomes or focus on certain specific deficiencies. FazBot can also reach out to individual
+students directly to provide in-depth or further assistance or answer to their queries.
+The FazBoard project has been selected as one of the exemplar projects by Educause and was highlighted in the
+2022 EDUCAUSE Horizon Report | Teaching and Learning Edition . This report profiles important trends and key
+technologies and practices shaping the future of teaching and learning and envisions a number of scenarios and
+implications for that future. This report also included as part of EDUCAUSE’s Showcase Series that spotlights the
+most urgent issues facing higher education.
+The FazBoard Novelty
+What sets FazBoard apart from other applications is the ability to put students in a simulated teaching/learning
+environment for both synchronous, asynchronous, or hybrid delivery along with an AI Assistant. FazBoard as an
+AI-Human hybrid solution takes advantage of AI and the democratization of Cognitive Computing, including the
+use of Machine and Deep Learning ML/DL and Natural processing languages (NLP/NLG/NLU) to also bridge the
+widening gap between learners’ openness and adaptation to technology and innovative high-tech devices, tools, and
+applications versus the integration of technology in instruction and teaching and the adoption of educational
+technology by teachers.
+Students today have gotten into the habit of focusing on grades and just getting the correct answer instead of
+learning. This is a result of the educational systems also placing all emphasis on grades. Students are willing to
+sacrifice learning the material if they receive the grade they want. Students have fallen into the habit of memorizing
+instead of understanding material. What makes FazBoard different is that it will show the students how to get the
+answer without giving them the answer, which puts the focus more on learning than memorizing.
+The challenges of learning and teaching have been more enraged during and post Covid19. The success of
+electronically assisted instruction, particularly in our virtual educational environments does not only hinge on the
+success of the Learning Course Management System (LCMS) as a delivery platform and the tools of virtual meeting
+
+-- 9 of 12 --
+
+spaces such as Zoom in terms of functionality and technical navigation but more so on the instructional and
+pedagogical design of the content being delivered in terms of rigor, depth, presentation, and style.
+Under this asepsis Instructional design and the sophistication of the LCMS are no longer sufficient to proclaim the
+success of Education in the true transfer of information and knowledge between learners and the facilitators.
+Additionally, all learners that are growing up digital no longer assimilate or even learn the same way, nor can they be
+taught using the traditional teaching styles and methods. This phenomenon is also exasperated by the widening gap
+between learners’ openness and adaptation to technology and innovative high-tech devices, tools, and applications
+versus the integration of technology in instruction and teaching and the adoption of academic technology by
+teachers. FazBoard is a solution based on using a design that addresses both the learning styles and preferences that
+have evolved and changed drastically in relationship to the teaching styles and methods that are still lagging.
+This solution is also designed to include Learning for AI assistant to personalize and adapt instructions based on
+instructional resources and the students’ learning preference allowing student to enhance the system’s adaptivity by
+improving the accuracy of the learner model. Another innovation from this solution is combining the power of
+automation in teaching/learning with cognitive process automation to access different systems and perform complex
+actions without routing to humans (teachers and admin), such as identifying all missing assignments, attendance,
+and other key performance indicators automatically and helping the faculty complete the tasks in the Student
+Engagement Roster or sending periodic friendly reminders to students etc…
+Conclusion and Next Steps
+Placing the focus on learning instead of teaching and engaging students through active learning using a combination
+of an infinite digital board and Artificial Intelligence is what makes this project innovative. The difference between
+the word Equality and Equity when it comes to learning and education are the two letters A&L that stand for “All
+Learn” All students are capable of learning, but they learn in a different way, under different conditions, and only
+when different instructional and pedagogical content design is applied to what they learn and how they learn. The
+FazBoard project aims to engage in intentional efforts to align teaching and learning activities with the diversity in
+classes and how to ensure equitable access and learning outcomes through Adaptive and Active Learning. The
+project also addresses the lack of connectedness and belated responses to students’ inquiries with 24/7 on-demand
+instant responses through a fun and engaging conversational driven AI TA Assistant persona.
+Following this first phase of the FazBoard project will be extended to cover more work on the AI Assistant (FazBot)
+learning in the following:
+• Intelligent Tutoring & Mentoring/Coaching: Learning to reaching out to all possible sources of knowledge
+beyond the LCMS and adapt to the needs of the individual learner.
+• Adaptive Learning Model: Learning to personalize and adapt instructions based on instructional resources
+and the students’ learning preference allowing student to enhance the system’s adaptivity by improving the
+accuracy of the learner model.
+• Open Learner Modeling: Learning to negotiate the learner model allowing students to check their knowledge
+and reflect on their learning or check for correct answers to increase the accuracy of learning.
+• RPA Integration: Combining the power of automation from cognitive RPA and I4PA to access different
+systems and perform complex actions without routing to humans (teachers and admin) – X#Productivity.
+• Sounds More Human: As key components speech-to-text and text-to-speech like NLP, Machine Learning,
+sentiment analysis, contextual and language understanding etc. become more advanced, FazBot will be able to
+conduct much more complex conversations.
+• Looks More Human: As AI-powered hosted video services and media presentation improve, FazBoard may
+be used for a variety of educational and training application with FazBot interfacing more with humans by
+looking more as human.
+The Future FazBoard works scope will also be extended to include:
+• More Personalized Learning and Customized Teaching: Using more Machine and Deep Learning with NLP
+to provide more individualized attention and learning to accommodate all learning preferences and
+personal/intellectual abilities regardless of diversity, disparity, time and space constrains. “The true meaning of
+no child left behind in education.”
+
+-- 10 of 12 --
+
+• New Human and AI Bot Partnerships: Future FazBot as an Edubot will be more than a human like TA but,
+still will not be replacing teachers and professors any time soon. Educators will collaborate with the FazBot to
+create more powerful learning and teaching environments and deliver much stronger Learning Outcomes.
+References
+Fahimirad, Mehrnaz; Nair, Pradeep Kumar; Shakib Kotamjani, Sedigheh (2019): Integration and Development of Generic
+Competencies into Malaysian Higher Education Context: Review of the Literature. Advance. Preprint.
+https://doi.org/10.31124/advance.7763687.v2
+Ai, H., and Litman, D. 2011. Assessing user simulation for dialog systems using human judges and automatic evalua- tion
+measures. Natural Language Engineering 17(04):511– 540.
+Beck, J., and Sison, J. 2006. Using knowledge tracing in a noisy environment to measure student reading proficiencies.
+International Journal of Artificial Intelligence in Education 16:129–143.
+Chi, M.; VanLehn, K.; Litman, D.; and Jordan, P. 2011. An evaluation of pedagogical tutorial tactics for a natural lan- guage
+tutoring system: A reinforcement learning approach. International Journal of Artificial Intelligence in Education
+21(1-2):83–113.
+D’Mello, S.; Craig, S.; Witherspoon, A.; McDaniel, B.; and Graesser, A. 2008. Automatic detection of learner’s affect from
+conversational cues. User Modeling and User-Adapted Interaction 18:1-2:45–80.
+Eskenazi, M. 2009. An overview of spoken language technology for education. Speech Communication 51(10):832– 844.
+Falakmasir, M.; Ashley, K.; Schunn, C.; and Litman, D. 2014. Identifying thesis and conclusion statements in student essays to
+scaffold peer review. In Intelligent Tutoring Systems, 254–259.
+Forbes-Riley, K., and Litman, D. 2011. Benefits and chal- lenges of real-time uncertainty detection and adaptation in a spoken
+dialogue computer tutor. Speech Communication 53(9–10):1115–1136.
+Forbes-Riley, K., and Litman, D. 2012. Adapting to mul- tiple affective states in spoken dialogue. In Proceedings of the 13th
+Annual Meeting of the Special Interest Group on Discourse and Dialogue, 217–226.
+Gamon, M.; Gao, J.; Brockett, C.; Klementiev, A.; Dolan, W.; Belenko, D.; and Vanderwende, L. 2008. Using contex- tual speller
+techniques and language modeling for ESL error correction. In Proceedings of IJCNLP.
+Higgins, D.; Burstein, J.; and Attali, Y. 2006. Identifying off-topic students essays without topic-specific training data. Natural
+Language Engineering 12:2:145–159.
+Kersey, C.; Eugenio, B. D.; Jordan, P.; and Katz, S. 2009. Ksc-pal: A peer learning agent that encourages students to take the
+initiative. In NAACL-HLT 2009 Workshops, The 4th Workshop on Innovative Use of NLP for Building Educa- tional
+Applications.
+Loukina, A.; Zechner, K.; Chen, L.; and Heilman, M. 2015. Feature selection for automated speech scoring. In Proceed- ings of
+the Tenth Workshop on Innovative Use of NLP for Building Educational Applications, 12–19.
+Luo, W., and Litman, D. 2015. Summarizing student re- sponses to reflection prompts. In Proceedings of the 2015 Conference on
+Empirical Methods in Natural Language Processing, 1955–1960.
+Mitkov, R.; Ha, L. A.; and Karamanis, N. 2006. A computer- aided environment for generating multiple-choice test items.
+Natural Language Engineering 12:2:177–194.
+Petersen, S. E., and Ostendorf, M. 2009. A machine learning approach to reading level assessment. Computer Speech and
+Language 23:89–106.
+Piwek, P.; Hernault, H.; Prendinger, H.; and Ishizuka, M. 2007. T2d: Generating dialogues between virtual agents au- tomatically
+from text. In Proceedings of IVA/LNAI, 161– 174.
+Rahimi, Z.; Litman, D. J.; Correnti, R.; Matsumura, L. C.; Wang, E.; and Kisa, Z. 2014. Automatic scoring of an an- alytical
+response-to-text assessment. In Intelligent Tutoring Systems, 601–610. Springer.
+
+-- 11 of 12 --
+
+Rahimi, Z.; Litman, D.; Wang, E.; and Correnti, R. 2015. Incorporating coherence of topics as a criterion in automatic
+response-to-text assessment of the organization of writing. In Proceedings 10th Workshop on Innovative Use of NLP for
+Building Educational Applications, 20–30.
+Rose´, C. P.; Kumar, R.; Aleven, V.; Robinson, A.; and Wu, C. 2006. Cycletalk: Data driven design of support for sim- ulation
+based learning. International Journal of Artificial Intelligence in Education 16(2):195–223.
+Smith, R. W., and Gordon, S. A. 1997. Effects of variable initiative on linguistic behavior in human-computer spoken natural
+language dialogue. Comput. Linguist. 23(1):141– 168.
+VanLehn, K.; Graesser, A. C.; Jackson, G. T.; Jordan, P.; Ol- ney, A.; and Rose´, C. P. 2007. When are tutorial dialogues more
+effective than reading? Cognitive Science 31(1):3–62.
+VanLehn, K. 2011. The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring sys- tems.
+Educational Psychologist 46(4):197–221.
+Yannakoudakis, H., and Briscoe, T. 2012. Modeling co- herence in ESOL learner texts. In Proceedings of the Sev- enth Workshop
+on Building Educational Applications Using NLP, 33–43. Association for Computational Linguistics.
+Zhang, F., and Litman, D. 2015. Annotation and classifica- tion of argumentative writing revisions. In Proceedings of the Tenth
+Workshop on Innovative Use of NLP for Building Educational Applications, 133–143.
+
+-- 12 of 12 --
+
