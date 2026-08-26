@@ -1,0 +1,513 @@
+
+
+SEIRI SEED Grant (SSG)
+9556756413500
+
+Section 1. Project Summary
+		Project Title: Improving student engagement, connectedness, and learning equity through AI-enhanced teaching & learning environments 
+		Project category: Departmental
+		Principal Investigators: 
+Dr. Fawzi BenMessaoud, Lecturer, Department of Human-centered Computing, fawzbenm@iupui.edu
+Dr. Louie Zhu, Senior Lecturer, Department of Human-centered Computing, louiezhu@iupui.edu
+Dr. Davide Bolchini, Professor and Department Chair, Department of Human-centered Computing, dbolchin@iupui.edu
+		Potential sources of future funding: NSF STEM-related grants
+
+Abstract: In teaching and learning in our undergraduate courses, we have identified 3 major problems dealing with students’ engagement, connectedness, and learning equity given the diversity of learners and teachers. We will introduce FazBoard as an artificially intelligent teaching and learning system to address these 3 major problems. By integrating AI, the system leverages the potential of human and AI interaction in educational contexts. The system allows the educational stakeholders and AI tools to complement each other’s strengths to achieve educational goals and improve outcomes. The FazBoard system consists of two essential components: an infinite digital canvas and the AI Assistant. The digital canvas creates a teaching and learning environment. It allows a teacher to present and deliver materials to the learners synchronously or asynchronously. It also facilitates interaction and collaboration between the teacher and individual students and among students. The AI Assistant provides 24/7 instant responses to students’ inquiries. It automates the collection of student inquiries and the learning analytics. Results can be used to improve the curriculum in terms of substance, difficulty levels, delivery methods and styles. 
+
+The FazBoard system allows a teacher to focus on learning instead of teaching and to engage students through active learning using a combination of an infinite digital board and Artificial Intelligence.  All students are capable of learning, but they learn in a different way, under different conditions, and only when different instructional and pedagogical content design is applied to what they learn and how they learn. The FazBoard project aims to engage in intentional efforts to align teaching and learning activities with the diversity in classes and to ensure equitable access and learning outcomes through adaptive and active learning. The project also addresses the lack of connectedness and belated responses to students’ inquiries in a traditional teaching and learning environment. The system provides students with 24/7 on-demand instant responses through a fun and engaging conversational driven AI Assistant persona.
+
+Our preliminary work consisted of using the initial version of the FazBoard solution and an EduBot in 3 different classes. For each class, a teacher’s space was created as shown in Section-2 following the Literature Review. The use of this teacher’s space demonstrated allowing the teacher to have a total view of the active participants with video and audio and having easy access to preloaded teaching and learning activities or lesson presentations for each session to share on the class board, and assistance from the AI bot. At any time, the teacher could share applications, browser sessions, screens, documents, whiteboards, and selected windows on the board with the entire class or with individual students, or the collaborative teams on their own spaces. At the end of the term, the students were invited to participate in a survey to share their experience. More than 82% of the 17 students in the survey strongly agreed that FazBoard with the AI assistant can improve the student/teacher communication. 98% of the respondents expressed total satisfaction with how FazBoard made the group work more efficient in comparison to Zoom especially with the screen share feature. Students also expressed how much they like that work is automatically saved on the board whereas zoom meetings leave all your work in different places. Some student comments examples included: 
+
+“It is very nice being able to have my own section of a board in which I can share my work very easily.” 
+“I really like the interactive nature of application and like virtual class participation to see other student's work.”
+“I like that I can put all my documents, files, etc. in one area to brainstorm and collaborate with others very easily. 
+
+		The FazBoard project has been selected as one of the exemplar projects by Educause and was highlighted in the 2022 EDUCAUSE Horizon Report | Teaching and Learning Edition . This report profiles important trends and key technologies and practices shaping the future of teaching and learning and envisions a number of scenarios and implications for that future. This report also included as part of EDUCAUSE’s Showcase Series that spotlights the most urgent issues facing higher education. 
+		
+
+Section 2. Project Description 
+		
+		Project Scope:
+The 3 problems we have identified in our teaching and learning are also amongst the major challenges we have faced in education for many years and continue to still face today in terms of the following:
+Keeping the student engaged and focused on learning in a world where the attention span has been reduced to seconds
+Disparity in instructional and learning technology and the lack of sense of connectedness and connection between students to teachers and their assistants
+Diversity of learners and teachers and lack of Equity in teaching and learning
+
+As a result of these ongoing challenges in teaching and learning, the need to place the focus on learning instead of teaching and engaging students through active learning has never been greater. Addressing the lack of connectedness and belated responses to students’ inquiries with fun and engaging methods and tools also tops the list of priority for educational institutions. Moreover, the difference between the word Equality and Equity are the two letters A&L that stand for “All Learn” All students are capable of learning, but they learn in a different way, under different conditions, and only when different instructional and pedagogical content design is applied to what they learn and how they learn. Hence, the need to engage in intentional efforts to align teaching and learning activities with the diversity in classes and how to ensure equitable access and learning outcomes, is now being stressed by all stakeholders.
+
+Additionally, what is fueling the Digital Transformation in education, and now being hastened by COVID-19, is not any different than any other enterprise. This fuel is extreme connectedness coupled with AI automation and augmented intelligence. As it is in all enterprises and organizational areas, augmented intelligence in education is driven by data explosions, cloud computing, and the rise of AI. This includes Machine and Deep Learning, Neural Networks, Natural Language Processing, and open AI systems. This proposal presents a solution based on using an infinite digital learning space design that integrates an AI Assistant with the four areas of Instructional Design (Functional, Technical, Content, and Pedagogical).
+
+This integrated human-AI hybrid system in an educational context provides a great tool to adjust the content/curriculum in terms of substance, difficulty, or clarity levels (CID) or the method and style of the delivery (PID). This pedagogical strategy aims to advance educational outcomes and revolutionize the student learning experience and performance (knowledge assimilation). 
+
+With open AI and so many bot platforms readily available, just about anyone can create a bot. However, a good educational bot should align the pedagogy of teaching (FID/TID) to the technology of learning (CID/PID) that makes good use of the transfer of learning to the bot since they are not born with the same inherently learning brain as humans. In this case any education bot is only as good as its framework if it is built on this alignment. We will demonstrate how our FazBoard integrates intelligence with an AI Assistant as a human-AI hybrid system for teaching and learning to leverage the potential of human-AI interaction in educational contexts. Systems and approaches, in which educational stakeholders and AI tools build upon, complement each other’s strengths to achieve educational objectives and improve outcomes. Our solution is an Intelligent Learning/Teaching human-AI hybrid system that uses an infinite digital canvas with embedded AI Assistant to simulate the collaborative teaching/learning spaces for teachers and students. It integrates teaching/learning materials and provides 24/7 instant responses and access to a virtual Teacher Assistant automating the collection of students’ inquiries and learning analytics. Results will be used to help adjust the curriculum in terms of substance, difficulty, or clarity levels or the methods and style of delivery. This solution is also believed to solve the zoom fatigue but more importantly rescue both students and faculty from death by Zoom or PowerPoint.
+
+In this project, we will be building on previously launched EduBots in our Ai and Bots Automation class to interact with our online students and will be integrating the use of an infinite digital canvas and Ai Cognitive Bots to address the 3 main challenges noted. The rational for our work is that this solution will help us achieve the following regarding each of the challenges:
+
+Teaching/Learning and students’ engagement:
+Provide a fun and engaging personalized messaging experience for our students who as growing digital beings would rather text or chat with a conversational bot than pick up the phone to call, e-mail, or schedule office hour meetings
+Provide a personalized individual and collaborative learning space that adapts instructions based on instructional resources and the students’ learning preference with more learning activities instead of teaching activities. 
+Integrate with all teaching material in the class or other supplemental learning materials from other sources outside the CLMS
+
+Teaching/Learning disparity and connectedness:
+Provide all students with 24/7 on-demand instant responses, especially to questions that are frequently asked by most students (like an FAQ)
+Act as a first line of teaching/learning assistant to provide the on-demand 24/7 connection to the growing number of students taking online classes
+Automate the collection and analytics of frequently asked questions by our students
+
+Diversity and learning equity
+Capture most asked questions by students automatically where we can query and organize all questions to make general or class wide announcements with answers/directions/clarifications or adjust the content/curriculum in terms of substance, difficulty, or clarity levels according to the diversity in classes and how to ensure equitable access and learning outcomes through Adaptive and Active Learning
+Reduce response time and address belated responses to all students, especially with large classes and greater diversity
+Students do not have to have access to any Ai or Bot platform to use the FazBot and can just use any device from anywhere 
+		
+
+	Participants
+We will recruit instructors who teach courses in several programs across the entire department. Several courses have been identified to cover a diverse number of students and subjects taught in 4 different programs: Informatics, AI, Data Science, and Media Arts and Science. Beyond the project and the piloted courses, the solution will be extended and offered in all other SOIC programs.
+
+Courses
+Faculty
+Program
+Estimated
+Students
+INFO I202 Social Informatics
+Fawzi BenMessaoud
+Informatics
+50
+INFO I220 AI Bots and Automation
+Fawzi BenMessaoud
+AI
+20
+INFO I201 Mathematical Foundations of Informatics
+Louie Zhu
+ 
+Informatics
+25
+INFOI-421 Applications of Data Mining
+Ran Chang
+ 
+Data Science
+25
+NEWM N413 Advanced Web Application Development
+Robert Skipworth 
+ 
+Media Arts and Science
+35
+
+	
+	Recruitment
+All participants will be notified prior to the beginning of each term via email and through announcements in Canvas. There will be an introduction to the board and orientation conducted for all students and participating faculty. The orientation will be recorded to make it available upon demand and for future and additional viewing by students and faculty.
+	
+	
+		Rationale 
+FazBoard falls in line with IUPUI’s Bicentennial Strategic Plan. The strive for excellent education, excellence in research, excellence in advancement and much more is contained in what FazBoard is looking to accomplish. The striving for excellent education is at the heart of what FazBoard wants to accomplish. With the emergence of COVID-19, and online schooling involving Zoom and other online services, FazBoard offers a better solution to keeping teachers and students connected with more available options to share work and improve understanding and performance. FazBoard will answer students’ questions intelligently and automatically. It allows students to easily work with others on a more easily manageable schedule and allows teachers to regularly check student progress and make adjustments if they are needed to better help students. Excellence in research is evident in FazBoard as well. FazBoard is a much-needed improvement in education, especially in the time of COVID-19 and online classes. With education at all levels getting moved to online, many ways of online schooling have been used to try to create as close to a real-life classroom setting. FazBoard gives the students and teacher and real-life classroom setting. From an operational point of view, FazBoard takes the positives of other services used for online classes and makes them better while also addressing the weaknesses. This has allowed for advancement in education. With FazBoard, more advancements in education are now possible with the ability to share work with anyone without having to waste time waiting for everyone involved to be available. This ability will allow students to work by themselves when other students are unavailable. With the AI bot acting as a TA, students can have questions answered without having to wait on a teacher’s availability/response, as well as allow teachers to see what students are working on much easier without having to “grant access” or “share screens” so everyone can see it.
+On a national level, FazBoard does align with the national initiatives. Student success is at the heart of education and FazBoard. COVID-19 put students at a disadvantage due to the inability to learn in a classroom environment, asking students to be productive, focused, and excel in an environment that was difficult to do so. FazBoard will allow students to be productive, focused and excel because of what FazBoard offers for education. Students and teachers can stay connected much easier through FazBoard, due to the view function that allows participants to see everyone’s work. FazBoard offers a place where students can meet without needing their teacher and still be productive and have their questions answered. It will offer a new opportunity for students to reach their full academic potential, in a situation where there are many obstacles that students are continuing to face and still are expected to maintain the same level of academic production despite not currently have the tools to realistically reach that potential.
+Literature Review
+There has been some research done in the area of enhancing education with the help of online instruction. Diane Litman addresses the differences between human and computer tutoring in her article “Natural Language Processing for Enhancing Teaching and Learning”, she states that, “it has been shown that students working one-on-one with human tutors often score higher than students working with computer tutors, with both typically scoring higher than students working on the same topic in classrooms (VanLehn 2011). One major difference between human tutors and current computer tutors is that only human tutors participate in unconstrained natural language dialogue with students, which has led to the conjecture that human tutoring might be so effective because of its use of dialogue” (Litman). While this is a concern, FazBoard addresses this with the conversational AI bot that functions as a TA. The AI bot is designed to be able to answer any question related to the course and gives real responses based on the questions that are asked. As well as being to answer questions without automated responses, the AI bot learns as the students learn. The bot is given a base set of knowledge that is required to help students, but as more and more questions are asked, the bot becomes smarter and smarter learning with the students. Litman expands on this idea, “researchers have developed systems that play the role of student peers rather than expert tutors (Kersey et al. 2009). 
+There has also been interest in going beyond one-on-one computer-student conversational interaction, by not only enabling human-machine but also improving human-human communication. Dialogue agents have been used to facilitate a student’s dialogue with other human students as in computer supported collaborated learning” (Litman). FazBoard however gives the students both the role of a student peer as well as the role of an expert tutor. But not only is FazBoard beneficial to students, but teachers as well. Litman talks about how the NLP (Natural Language Processing) is being used for teachers, “primarily with teachers in mind, NLP is being used to try to automate tasks that traditionally have required manual effort, e.g., creating curriculum or assessment materials” (Litman). FazBoard allows students to not have to wait for teacher responses, the AI bot acts as the teacher in the setting allowing teachers and students to be more productive.
+The new way of online classes makes the presentation of information more complicated than it needs to be. Toshio Okamoto and Mizue Kayama address this, “the knowledge management in educational context is defined as follows: ‘the systematic process of finding, selecting, organizing, distilling, and presenting information in a way that improves a learner's comprehension and/or ability to fulfill his/her current learning objectives.’ The information of learning entity contains the expressed knowledge by learners. This overt knowledge can be represented by natural language as verbal information” (Okamoto). FazBoard makes this process easier with a more accessible way to presenting information. The ability to see what everyone is working on through FazBoard will improve a learner’s ability to fulfill his/her learning objectives. This also eliminates time being wasted on sharing screens and connecting and moving cameras that could be being used on projects and questions.
+Sedigheh Shakib Kotamjani explains why the use of artificial intelligence, which FazBoard uses, can be beneficial in education, especially higher-level education. “Higher education is fundamentally associated with advances in innovative technologies and high computational capacities of intelligent machines. Hence, the developments in the field of artificial intelligence provides new opportunities and challenges for teaching and learning in the context of higher education; moreover, artificial intelligence has the potential to make effective changes in the core design of institutions in higher education…to date, in higher education, students are placed in the center of challenges for learning and teaching. Human-AI interaction is considered as a kind of solution or collaboration that can assist the disabled people around the world. Therefore, these technologies can inspire people to take advantage of AI in higher education. It can motivate learners and teachers to be more engaged in the learning and teaching process” (Kotamjani). This is what the goal of education should be, to have the learners and teachers engaged in the learning process. FazBoard wants to bring that back in this world of COVID-19 and online classes, it is so easy to lose touch with the learning process. Students through FazBoard can get back into the feel of a classroom with the students and teachers present. With FazBoard changes to online schooling can be made for the better that will keep students engaged and a part of a true learning process. 
+Kotamjani says, “innovation in education is not just a matter of putting more technology into more classrooms; it is about changing approaches to teaching so that students acquire the skills they need to thrive in competitive global economies (Schleicher, 2012)” (Kotamjani). But more than just reconnecting students with the learning process, FazBoard and artificial intelligence can improve instruction. “In educational system, the educational goals can be better achieved and managed by artificial intelligence (AI). By using AI instructors can analyze students in a class and recognize who is a slow learner to understand the topics. If student has some weaknesses in some areas or he/she fails to understand few topics consequently AI analysis would showcase this report to lecturer or parents, then appropriate action can be taken by lecturer to scaffold learning… AI can assist lecturers in terms of homework. For instance, Coursera, which acts as an enormous open online course provider, evaluates students’ responses to a problem. 
+As Coursera found that a large number of students submitted the incorrect answer to a homework, the teacher is alerted through the system and the system gives prospective students a message to offer clues to the right answer. This AI system contributes to provide explanation of courses, and to ensure that all students are building the same conceptual basis” (Kotamjani). Kotamjani also address five tools that will shape AI in education that FazBoard focuses on as well: “Artificial Intelligence Can Automate Grading in Educational Context, Students Could Receive Supplementary Support from AI Tutors, AI programs Can Give Students and Lecturers a Constructive Feedback, AI Can Alter the Role of Teachers, AI Makes the Process of Trial-and-Error Learning Less Daunting” (Kotamjani). FazBoard focuses on these five tools. The AI Bot can automate the grading and let students know what assignments are missing, students can ask the AI bot questions if the teacher is unavailable as well as give immediate feedback, and finally the AI bot is designed to act as the teacher when the teacher is unavailable.
+The team has used the Knowledge Departed & Knowledge Assimilated (KDKA) Instructional Design (ID) model to create and test the use of an infinite digital canvas to simulate the teacher’s, individual learner, and collaborative learning spaces. The overall design focused on leveraging the use of active learning pedagogy and the KDKA model approaches to teaching and learning in the context of knowledge departed (KD) from the instructor’s side and knowledge assimilated (KA) on the learner’s side. This model affirms that the two sides are interdependent at every stage in the design, development, and implementation of curriculum, including e-learning content. It is based on the concept that every teaching activity is a learning activity but not every learning activity is a teaching activity. Hence, placing the focus more on learning instead of teaching and engaging students through active learning using the FazBoard.
+77216013906500
+
+By using the KDKA model and digital affordances of the courseware in the Learning Management System (LMS) Canvas the focus was placed on embedding active learning pedagogy and the KDKA instructional design concepts, which includes analyzing learners’ background information, identifying types of content knowledge, constructing intended learning outcomes, designing interactive teaching and learning activities, and developing the evaluation and fitting assessments aligned with the appropriate students’ deliverables. An AI TA assistant prototype was added to facilitate the active learning and addressing the lack of connectedness and belated responses to students’ inquiries with 24/7 on-demand instant responses. The following are the examples of the 3 simulate spaces; the teacher’s, individual learner, and collaborative learning using the designed KDKA templates for each space:
+
+The Teacher’s Space: Allows the teacher to have a total view of the active participants with video and audio and easy access and assistance from the AI bot to preloaded teaching and learning activities or lesson presentations for each session to share on the class board. At any time, teachers can share applications, browser sessions, screens, documents, whiteboards, and selected windows on the board with individual students, the entire class, or with the collaborative teams. Teachers can also pull from the individual learning or collaborative team spaces to share with all on the class board.8445526035000
+
+The Group’s learning Space (Always viewable to teacher): At any time and at the same time, every team member can share applications, browser sessions, screens, documents, whiteboards, and selected windows on their own space or on the team’s collaborative space. All team members can contribute, collaborate, or work together in real time and in the same space or their own space viewable to others. Each team can present to the entire class when called upon and teachers can pull from each collaborative team’s spaces to share with all on the class board. All learners have access to the AI Assistant at any time in their collaborative learning space to answer questions about the course, connect to the teacher or relay their query, or carry out a conversation.
+17610717526000
+
+The Individual Learner’s Space (Always viewable to teacher): At any time and in real time the teacher and every learner in their own dedicated learning space can share applications, browser sessions, screens, documents, whiteboards, and selected windows. The teacher can join any individual learner’s space to assist or work together with them in real time. Each learner can present to the entire class when called upon and teachers can pull from each learner’s space to share with all on the class board. All learners have access to the AI Assistant at any time in their dedicated learning space to answer questions about the course, connect to the teacher or relay their query, or carry out a conversation.
+
+		
+		Novelty
+What sets FazBoard apart from other applications is the ability to put students in a simulated teaching/learning environment for both synchronous, asynchronous, or hybrid delivery along with an AI Assistant. FazBoard as an AI-Human hybrid solution takes advantage of AI and the democratization of Cognitive Computing, including the use of Machine and Deep Learning ML/DL and Natural processing languages (NLP/NLG/NLU) to also bridge the widening gap between learners’ openness and adaptation to technology and innovative high-tech devices, tools, and applications versus the integration of technology in instruction and teaching and the adoption of educational technology by teachers.
+
+Students today have gotten into the habit of focusing on grades and just getting the correct answer instead of actually learning. This is a result of the educational systems also placing all emphasis on grades. Students are willing to sacrifice learning the material as long as the get the grade they want. Students have fallen into the habit of memorizing instead of understanding material. What makes FazBoard different is that it will show the students how to get the answer without giving them the answer, which puts the focus more on learning than memorizing.
+The challenges of learning and teaching have been more enraged during and post Covid19. The success of electronically assisted instruction, particularly in our virtual educational environments does not only hinge on the success of the Learning Course Management System (LCMS) as a delivery platform and the tools of virtual meeting spaces such as Zoom in terms of functionality and technical navigation but more so on the instructional and pedagogical design of the content being delivered in terms of rigor, depth, presentation, and style. 
+
+Under this asepsis Instructional design and the sophistication of the LCMS are no longer sufficient to proclaim the success of Education in the true transfer of information and knowledge between learners and the facilitators. Additionally, all learners that are growing up digital no longer assimilate or even learn the same way, nor can they be taught using the traditional teaching styles and methods. This phenomenon is also exasperated by the widening gap between learners’ openness and adaptation to technology and innovative high-tech devices, tools, and applications versus the integration of technology in instruction and teaching and the adoption of academic technology by teachers. FazBoard is a solution based on using a design that addresses both the learning styles and preferences that have evolved and changed drastically in relationship to the teaching styles and methods that are still lagging.
+
+This solution is also designed to include Learning for AI assistant to personalize and adapt instructions based on instructional resources and the students’ learning preference allowing student to enhance the system’s adaptivity by improving the accuracy of the learner model. Another innovation from this solution is combining the power of automation in teaching/learning with cognitive process automation to access different systems and perform complex actions without routing to humans (teachers and admin), such as identifying all missing assignments, attendance, and other key performance indicators automatically and helping the faculty complete the tasks in the Student Engagement Roster or sending periodic friendly reminders to students etc…
+		
+		
+		Assessment and Evaluation Plan
+The ultimate objective of the FazBoard project is to address and improve students’ engagement, connectedness, and equity in learning outcomes. To evaluate the project, we will collect both qualitative and quantitative data through pre- and post- survey, observations, focus groups, and interviews. The assessment will focus on how the project helps learners and facilitators in the following areas:
+
+Placing the focus on learning instead of teaching and engaging students through active learning using the FazBoard.
+Addressing the lack of connectedness and belated responses to students’ inquiries with 24/7 on-demand instant responses through a fun and engaging conversational driven AI TA Assistant persona.
+Using the FazBoard to engage in intentional efforts to align teaching and learning activities with the diversity in classes and how to ensure equitable access and learning outcomes through Adaptive and Active Learning.
+
+The assessment strategy of this project will consist of a mixed qualitative and quantitative evaluating and analysis of 5 data sets collected on the impact and significance of the curriculum enhancement and redesign of the courses. The 5 data sets collection will be obtained from conducting the following activities:
+
+Grades will be collected for each course to perform a comparative analysis of results from post and after the use of the FazBoard for a full academic year.
+At the end of each course, a student course evaluation and survey with specific questions on students’ engagement, connectedness, and equity in learning outcomes will be administered using Likert and rating scale questions as well as some open-ended and ranking questions. 
+At the end of the project, a faculty course evaluation will be conducted with each participant through an interview using specific questions on students’ engagement, connectedness, and equity in learning outcomes and highlighting learned lessons and best practices from each participant.
+At the end of the project, we will conduct a presentation for all the faculty in the department to share the highlights of the FazBoard project and the lessons learned in a panel format. All faculty will be asked to complete a survey to collect their feedback and analyze their input along with the students’ results.
+During the course of the project, a minimum of 2 observations for each course using the FazBoard solution will be conducted by the department chair, or other faculty members.
+
+		
+Through our evaluation process using the data collected above, we will then calculate grade distributions and in-class FazBoard participation and performance and conduct a comprehensive evaluation and analysis to measure and describe evidence of the three main objectives: students’ engagement, connectedness, and equity in learning outcomes. We expect to see an increase in the following benefits:
+Comfort and Immediacy: Reduce students’ anxiety and worries while still asking for an immediate response. No more death by Zoom or PowerPoint. Students can feel comfortable and anonymous, as well as confidence that they will get the information they seek.
+Data Quality from Interactions: Unlike teachers FazBot can be aware of all the questions, struggles, and learning challenges and solutions or answers provided during the interactions. FazBot can keep track of all historical records from all interactions allowing this data to be used for analysis and more learning analytics to improve learning outcomes or focus on certain specific deficiencies. FazBot can also reach out to individual students directly to provide in-depth or further assistance or answers to their queries.
+		
+		We will then reflect on the evaluations and academic performance and use the results to guide the refinement and improvement of the FazBoard solution.
+		
+		
+		Role of Key Personnel 
+Fawzi BenMessaoud, Department of Human-Centered Computing, School of Informatics and Computing, PI.
+Fawzi has been involved in higher education curriculum design and development for more than 30 years and has directed and developed several educational technology projects as a software developer. Holds several AI professional certificates as an AI Assistant Developer and AI Conversation Designer. He has conducted several technology integrations programs and has designed, developed, and successfully mapped an information security systems program to National Security Agency Information Assurance standards, which received NSA Committee on National Security Systems approval in 2007. He has directed several teams to design, develop, and deliver content, including interactive learning and assessment materials at all academic levels. BenMessaoud worked directly with Jack Welch and designed the Jack Welch MBA program (later became the Jack Welch Management Institute). BenMessaoud has designed and integrated lab simulation to deliver information security system courses online. This project was selected among top 101 Best Practices in Integrating Technology with Higher Education for 2005 by Campus Technology magazine.
+
+In this project, BenMessaoud will focus on the design and development of the AI conversational software bot and the design and integration with the teachers’, individual, and collaborative learning spaces on the digital canvas. BenMessaoud will coordinate the training and implementation of this solution with all the faculty involved in this project and will also collaborate with Louie and Davide on the assessment and dissemination. 
+Liugen (Louie) Zhu, Department of Human-Centered Computing, School of Informatics and Computing, Co-PI.
+Louie Zhu received his Ph.D. degree in 2001 from University of Illinois at Urbana-Champaign. Since then, he has dedicated his career in undergraduate education and research. He is currently a senior lecturer of Informatics at the School of Informatics and Computing, IUPUI.
+Zhu is a big believer of active learning. Over the years, he has used various active learning methods in his courses to engage students and promote student participation. Zhu has given presentations at international and national conferences and published journal articles focused on Scholarship of Teaching and Student Learning. In 2015, Zhu received Indiana University Trustees’ Teaching Award, which recognizes his positive impact on learning through the direct teaching of students and a sustained level of teaching excellence. For research, Zhu is a Co-PI of a 5-year NSF grant titled “Empowering Informatics Diversity Enhanced Workforce” and the PI of a Curriculum Enhancement Grant titled “Enhancing the Informatics curriculum by bridging signature assignments and assessing learning outcomes of three required core courses”.
+In this project, Zhu will focus on assessing the impacts of the FazBoard system on student learning and exploring options to integrate the AI Teaching Assistant with FazBoard as well as other course management systems such as Canvas.
+
+Davide Bolchini, PhD, Full Professor and Chair, Department of Human-Centered Computing, School of Informatics and Computing, Co-PI.  
+In his role as Chair of the largest department of the School of Informatics and Computing at IUPUI, Dr. Bolchini oversees a department with over 800+ students across three undergraduate programs (Informatics, AI and Media Arts and Science) and two major graduate MS and PhD programs (Human-Computer Interaction and Data Science), staffed with 25+ full-time faculty and 20+ adjunct instructors. In this project, Dr. Bolchini will assist the PI and Co-PI in making sure that the teaching and learning in the Department (across the cross-section of courses selected for the intervention) meet the School and campus requirements in terms of student learning outcomes while integrating the innovative AI-based interactive platform proposed in this project.  Dr. Bolchini will provide feedback to the investigators during the instructional design and evaluation activities, including facilitating the integration of the intervention across different courses and instructors.
+		
+		
+		Dissemination Plan
+	The findings and FazBoard solution will be presented and shared at the following peer-reviewed international conferences:
+	
+The Society for Information Technology and Teacher Education (SITE) and the Educational Media (EdMedia + Innovate Learning) are international conferences organized by the Association for the Advancement of Computing in Education (AACE). Both peer review conferences feature and highlight the following:
+Advanced Technologies for Learning and Teaching, including Collaborative learning technologies and Mobile teaching and learning technologies
+Alternative and innovative assessment methods, including Performance and Learning Outcomes assessments
+We will present the FazBoard project as part of the innovative approaches to teaching and Learning environments and the use of Technology Enhanced Learning (TEL) with the EDUCAUSE Annual Conference. This annual Conference showcases the best thinking in higher education IT. The Educause conference also brings together professionals and technology providers from around the world looking to explore solutions to continuing challenges in STEM education giving us a larger and diverse audience. The FazBoard project has been selected as one of the exemplar projects by Educause and was highlighted in the 2022 EDUCAUSE Horizon Report | Teaching and Learning Edition . This report profiles important trends and key technologies and practices shaping the future of teaching and learning and envisions a number of scenarios and implications for that future. This report also included as part of EDUCAUSE’s Showcase Series that spotlights the most urgent issues facing higher education. 
+We will present our findings and product at the Original Lilly Conference on College Teaching. This is a well-known, international conference dedicated to improving college teaching through evidence-based practices. Presentations demonstrate excellence in research, innovation, application, or integration. Our project will fit well in the innovation and application categories.
+
+We will work with the National Institute of Science and Technology (NIST) through it’s Professional Research Experience Program (PREP) to participate in one of their Science, Technology, Engineering and Mathematics (STEM) symposiums to present the FazBoard project. Our IUPUI faculty will be invited to attend as well allowing for an opportunity to inform the scholarship of STEM education throughout a larger academic community and contribute to a diverse and inclusive STEM participant. 
+	
+	We will submit a manuscript to the following two educational peer-reviewed journals:
+	Journal on Excellence in College Teaching. This is a peer-reviewed journal published at Miami University. The journal is published four times a year. 
+	International Journal of STEM Education. This journal is a multidisciplinary journal in subject-content education that focuses on the study of teaching and learning in science, technology, engineering, and mathematics. It is being established as a brand-new, forward-looking journal in the field of education and is indexed by over 35 databases and knowledge repositories used in education, including: SCOPUS, EBSCO, ERIC, ERIH PLUS, Google Scholar, ProQuest’s databases just to name few. We believe publishing with this journal, will also allow us to promote research and educational development in the rapidly evolving field of STEM education around the world.
+	
+	
+		Broader Impacts
+The results of this project will provide a solid intellectual and empirical basis to pursue NSF STEM-related grants. Following this first phase of the FazBoard project with the help of the SEIRI grant, we will extend the project to submit for an NSF grant with the National AI Research Institute in Human-AI Interaction and Collaboration. The project will be extended to cover more work on the AI Assistant (FazBot) learning in the following:
+
+Intelligent Tutoring & Mentoring/Coaching: Learning to reach out to all possible sources of knowledge beyond the LCMS and adapt to the needs of the individual learner.
+Adaptive Learning Model: Learning to personalize and adapt instructions based on instructional resources and the students’ learning preference allowing student to enhance the system’s adaptivity by improving the accuracy of the learner model.
+Open Learner Modeling: Learning to negotiate the learner model allowing students to check their knowledge and reflect on their learning or check for correct answers to increase the accuracy of learning.
+RPA Integration: Combining the power of automation from cognitive RPA and I4PA to access different systems and perform complex actions without routing to humans (teachers and admin) – X#Productivity.
+Sounds More Human: As key components speech-to-text and text-to-speech like NLP, Machine Learning, sentiment analysis, contextual and language understanding etc. become more advanced, FazBot will be able to conduct much more complex conversations.
+Looks More Human: As AI-powered hosted video services and media presentation improve, FazBoard may be used for a variety of educational and training applications with FazBot interfacing more with humans by looking more as human.
+
+The Future FazBoard work scope for an NSF grant will also be extended to include:
+More Personalized Learning and Customized Teaching: Using more Machine and Deep Learning with NLP to provide more individualized attention and learning to accommodate all learning preferences and personal/intellectual abilities regardless of diversity, disparity, time and space constrains. “The true meaning of no child left behind in education.”
+New Human and AI Bot Partnerships: Future FazBot as an EduBot will be more than a human like TA but, still will not be replacing teachers and professors any time soon. Educators will collaborate with the FazBot to create more powerful learning and teaching environments and deliver much stronger Learning Outcomes.
+	
+	
+		References (these will not count towards the 8-page maximum)
+
+Ada. (2022, April 21). Conversational AI: What it is and how it works. Conversational AI: What It Is and How It Works. Retrieved April 26, 2022, from https://www.ada.cx/conversational-ai#:~:text. 
+		
+Ai, H., and Litman, D. 2011. Assessing user simulation for dialog systems using human judges and automatic evalua- tion measures. Natural Language Engineering 17(04):511– 540.
+
+Barrett, M., Branson, L., Carter, S., DeLeon, F., Ellis, J., Gundlach, C., & Lee, D. (2019). Using Artificial Intelligence to Enhance Educational Opportunities and Student Services in Higher Education. Inquiry: The Journal of the Virginia Community Colleges, 22 (1). Retrieved from https://commons.vccs.edu/inquiry/vol22/iss1/11
+
+Beck, J., and Sison, J. 2006. Using knowledge tracing in a noisy environment to measure student reading proﬁciencies. International Journal of Artiﬁcial Intelligence in Education 16:129–143.
+
+Chi, M.; VanLehn, K.; Litman, D.; and Jordan, P. 2011. An evaluation of pedagogical tutorial tactics for a natural lan- guage tutoring system: A reinforcement learning approach. International Journal of Artiﬁcial Intelligence in Education 21(1-2):83–113.
+
+D’Mello, S.; Craig, S.; Witherspoon, A.; McDaniel, B.; and Graesser, A. 2008. Automatic detection of learner’s affect from conversational cues. User Modeling and User-Adapted Interaction 18:1-2:45–80.
+
+Eskenazi, M. 2009. An overview of spoken language technology for education. Speech Communication 51(10):832– 844.
+
+Falakmasir, M.; Ashley, K.; Schunn, C.; and Litman, D. 2014. Identifying thesis and conclusion statements in student essays to scaffold peer review. In Intelligent Tutoring Systems, 254–259.
+
+Fahimirad, Mehrnaz; Nair, Pradeep Kumar; Shakib Kotamjani, Sedigheh (2019): Integration and Development of Generic Competencies into Malaysian Higher Education Context: Review of the Literature. Advance. Preprint. https://doi.org/10.31124/advance.7763687.v2
+
+Forbes-Riley, K., and Litman, D. 2011. Beneﬁts and challenges of real-time uncertainty detection and adaptation in a spoken dialogue computer tutor. Speech Communication 53(9–10):1115–1136.
+
+Forbes-Riley, K., and Litman, D. 2012. Adapting to multiple affective states in spoken dialogue. In Proceedings of the 13th Annual Meeting of the Special Interest Group on Discourse and Dialogue, 217–226.
+
+Gamon, M.; Gao, J.; Brockett, C.; Klementiev, A.; Dolan, W.; Belenko, D.; and Vanderwende, L. 2008. Using contex- tual speller techniques and language modeling for ESL error correction. In Proceedings of IJCNLP.
+
+Higgins, D.; Burstein, J.; and Attali, Y. 2006. Identifying off-topic students essays without topic-speciﬁc training data. Natural Language Engineering 12:2:145–159.
+
+Kersey, C.; Eugenio, B. D.; Jordan, P.; and Katz, S. 2009. Ksc-pal: A peer learning agent that encourages students to take the initiative. In NAACL-HLT 2009 Workshops, The 4th Workshop on Innovative Use of NLP for Building Educa- tional Applications.
+
+Loukina, A.; Zechner, K.; Chen, L.; and Heilman, M. 2015. Feature selection for automated speech scoring. In Proceed- ings of the Tenth Workshop on Innovative Use of NLP for Building Educational Applications, 12–19.
+
+Luo, W., and Litman, D. 2015. Summarizing student re- sponses to reﬂection prompts. In Proceedings of the 2015 Conference on Empirical Methods in Natural Language Processing, 1955–1960.
+
+Mitkov, R.; Ha, L. A.; and Karamanis, N. 2006. A computer- aided environment for generating multiple-choice test items. Natural Language Engineering 12:2:177–194.
+
+Okonkwo, C. W., & Ade-Ibijola, A. (2021). Chatbots applications in education: A systematic review. Computers and Education: Artificial Intelligence, 2. Retrieved from https://doi.org/10.1016/j.caeai.2021.100033 
+
+Petersen, S. E., and Ostendorf, M. 2009. A machine learning approach to reading level assessment. Computer Speech and Language 23:89–106.
+
+Piwek, P.; Hernault, H.; Prendinger, H.; and Ishizuka, M. 2007. T2d: Generating dialogues between virtual agents au- tomatically from text. In Proceedings of IVA/LNAI, 161– 174.
+
+Rahimi, Z.; Litman, D. J.; Correnti, R.; Matsumura, L. C.; Wang, E.; and Kisa, Z. 2014. Automatic scoring of an an- alytical response-to-text assessment. In Intelligent Tutoring Systems, 601–610. Springer.
+
+Rahimi, Z.; Litman, D.; Wang, E.; and Correnti, R. 2015. Incorporating coherence of topics as a criterion in automatic response-to-text assessment of the organization of writing. In Proceedings 10th Workshop on Innovative Use of NLP for Building Educational Applications, 20–30.
+
+Rose´, C. P.; Kumar, R.; Aleven, V.; Robinson, A.; and Wu, C. 2006. Cycletalk: Data driven design of support for sim- ulation based learning. International Journal of Artiﬁcial Intelligence in Education 16(2):195–223.
+
+Smith, R. W., and Gordon, S. A. 1997. Effects of variable initiative on linguistic behavior in human-computer spoken natural language dialogue. Comput. Linguist. 23(1):141– 168.
+
+VanLehn, K.; Graesser, A. C.; Jackson, G. T.; Jordan, P.; Ol- ney, A.; and Rose´, C. P. 2007. When are tutorial dialogues more effective than reading? Cognitive Science 31(1):3–62.
+
+VanLehn, K. 2011. The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring sys- tems. Educational Psychologist 46(4):197–221.
+
+Yannakoudakis, H., and Briscoe, T. 2012. Modeling co- herence in ESOL learner texts. In Proceedings of the Sev- enth Workshop on Building Educational Applications Using NLP, 33–43. Association for Computational Linguistics.
+
+Zhang, F., and Litman, D. 2015. Annotation and classiﬁca- tion of argumentative writing revisions. In Proceedings of the Tenth Workshop on Innovative Use of NLP for Building Educational Applications, 133–143.
+		
+
+Section 3. Project Timeline  
+	Use a timeline to depict the schedule for your project. The timeline should include start and finish dates for your project as well as the dates or timeframe during which various project tasks will occur.
+	The 2022 SSG project period is July 2022 to July 2024, so the project timeline should be within that timeframe.
+Date
+Task
+July 22 – June 23
+Design and develop the FazBoard
+July 22 – June 23
+Create and embed the AI Assistant as a TA into the FazBoard
+July 23 – July 24
+Deploy the FazBoard and the AI Assistant in courses in the department
+July 23 – July 24
+Train the AI Assistant to use the course materials and other data sources to assist students in learning
+July 23 – July 24
+Assess the effectiveness of FazBoard and AI Assistant in improving student learning and assisting the professor
+
+Section 4. Budget Overview Louie
+	
+Section 5. Budget Justification
+The fund from the SEIRI grant will support three faculty members from the School of Informatics and Computing and one graduate student hourly. The grant will support the faculty member for summer weeks in June and July of 2022 and 2023 and additional academic time during the Fall and Spring semesters when the target courses are being taught. 
+
+Fawzi Ben Messaoud is the instructor of INFO-I 202 Social Informatics and I220 AI Bot and Automation. Fawzi will devote 15% of summer effort each summer during the entire project period. Fawzi will be paid $6,995 in total.
+
+Louie Zhu is the instructor of INFO-I 201 Mathematical Foundations of Informatics.
+Louie will devote 11% summer effort over each summer during the entire project period. Louie will be paid $5,660 in total.
+
+Davide Bolchini is the chair of the Department of Human-Centered Computing. He will devote 1% of his summer effort in 2022 and 2% summer effort in 2023. Davide will be paid $1,407 in total.
+
+The hourly graduate student will devote 480 FTEs in two semesters. The student will be paid $12,096 in total.
+
+Section 6. PI and Co-PI Biographical Sketches 
+
+Fawzi BenMessaoud holds a PH.D. in Information Technology, an MBA (Information Systems), and a BS in Computers and Electronics Engineering. BenMessaoud has been involved in higher education for more than 30 years as an educator, administrator, and academic leader at the campus and corporate levels. An active accreditation team chair and evaluator since 2001, he’s directed several international projects as a software developer. BenMessaoud has worked for several years as an intelligence analyst prior to being selected by the FBI as a special agent. He has conducted several technology integrations programs and has designed, developed, and successfully mapped an information security systems program to National Security Agency Information Assurance standards, which received NSA Committee on National Security Systems approval in 2007.
+
+BenMessaoud has directed several teams to design, develop, and deliver content, including interactive learning and assessment materials at all academic levels. He has worked directly with Jack Welch and designed the Jack Welch MBA program (now the Jack Welch Management Institute). BenMessaoud has designed and integrated lab simulation to deliver information security system courses online. This project was selected among top 101 Best Practices in Integrating Technology with Higher Education for 2005 by Campus Technology magazine. In addition, Dr. BenMessaoud has presented at several international and world conferences on instructional technologies, educational media, and technology integration.
+		
+Grants/Research Projects
+
+Title
+Granting Agency
+Role
+Amount
+Dates
+MENA (United Nation Project)
+Interactive Learning Material Translation and Instructional Design.
+Pearson
+PI
+40,000
+2004 – 2005
+Learning Activities with Integrated Lab Simulation. A Platform to deliver Information Security System courses online. Project was selected among top 101 Best Practices in Integrating Technology with Higher Education for 2005 by Campus Technology
+magazine.
+ESI
+PI
+75,000
+2005
+Information System Security CNSS Program. Designed and mapped to NSA Information Security Assurance standards. Program was
+approved by the NSA in April 2007
+ESI
+PI
+140,000
+2006 - 2007
+Jack Welsh MBA Program
+Jack Welsh
+Management Institute
+PI
+68,000
+2008
+Curriculum Enhancement Fellowship
+School of Informatics and Computing,
+IUPUI
+PI
+3,000
+2016
+Mosaic Active Learning Initiative
+Indiana University
+PI
+1,000
+2018 – 2019 
+Enhancing the Informatics curriculum by bridging signature assignments and assessing learning outcomes of three required core courses
+Center for Teaching and Learning (CTL), IUPUI
+CO-PI
+15,000
+2019 - 2020
+
+SoTL publications and Presentations
+BenMessaoud F., Zhu L. (2022). FazBoard: an AI-Educational hybrid Teaching & Learning System. Proceedings of the Future Technologies Conference (SITE) 2022. SITE 2022, April 11-15, San Diego, California. 
+BenMessaoud, F., Husted, T. E., Hall, D. W., Handlon, H. N., & Kshirsagar, N. V. (2020). My Personal Brand and My Web Presence: Mining Digital Footprints and Analyzing Personas in the World of IOT and Digital Citizenry. Proceedings of the Future Technologies Conference (FTC) 2019 (pp. 596–604). Springer International Publishing.
+BenMessaoud, F., Hust, T. E., Hall, D. W., Handlon, H. N., & Kshirsagar, N. V. (2019, June). My Personal Brand and My Web Presence: Mining Digital Footprints and Analyzing Personas in the World of IOT and Digital Citizenry. In EdMedia+ Innovate Learning (pp. 1-7). Association for the Advancement of Computing in Education (AACE).
+		
+BenMessaoud F., Sewell T., Ryan S. (2018) Personal Branding and Digital Citizenry: Harnessing the Power of Data and IOT. Proceedings of the Future Technologies Conference (FTC) 2018. FTC 2018, Vancouver, Canada. Advances in Intelligent Systems and Computing, vol 880. 
+BenMessaoud F., Ajineh N (2017, July). Building Intelligent Organizations: Introducing a Knowledge Capital Transformation Framework. IEEE 2017 Computing Conference, London, UK.
+
+BenMessaoud F. (2016, December). Rise of intelligent organizations: Using BI tools to build intelligent knowledge capital. IEEE 2016 - Future Technologies Conference, Page(s):644 – 654, San Francisco, United States.
+BenMessaoud F. (2015, July). ICT-BDCS 2015--InfoComm Technologies: Big Data, Cloud and Security. Global Science and Technology Forum 6th Annual International Conference, Singapore.
+
+BenMessaoud, F., MacDorman, K. F. & Gadde, P. (2015). Integrating business intelligence to manage campus operations, improve performance, and master outcomes. In S. Carliner, C. Fulford & N. Ostashewski (Eds.), Proceedings of EdMedia: 2015 World Conference on Educational Media and Technology 2015 (p. 617). Association for the Advancement of Computing in Education (AACE), Montreal, Canada.
+
+BenMessaoud F. (2015). Using Active Learning Pedagogy and the KDKA Instructional Design Model in Curriculum Development. Career Education Review, October 2015, Section I, p29.
+
+BenMessaoud, F., & MacDorman, K. F. (2013). Focus on learning not teaching: Using intelligent learning systems to master retention and outcomes. Accrediting Council for Independent Colleges and Schools. November 7-9, 2013. Jacksonville, Florida.
+BenMessaoud F. (2011, June). Using Touch Technology to Build Interactive Learning and Teaching activities. ED-MEDIA 2011--World Conference on Educational Multimedia, Hypermedia & Telecommunications, Lisbon, Portugal.
+
+BenMessaoud F. (2011, March). Technology in Interactive Learning and Teaching. Global Learn Asia Pacific 2011--Global Conference on Learning and Technology, Melbourne, Australia.
+
+BenMessaoud F. (2010, June). Educational Technology Integration and Interactive Learning. ED-MEDIA 2010--World Conference on Educational Multimedia, Hypermedia & Telecommunications, Toronto, Canada.
+
+BenMessaoud F. (2009, June). Instructional Technology for 21st Century learners. ED-MEDIA 2010--World Conference on Educational Multimedia, Hypermedia & Telecommunications, Waikiki, Hawaii.
+
+BenMessaoud F. (2009, October). Building Sustainable Online Content. E-Learn 2009--World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education, Vancouver, Canada.
+
+BenMessaoud F. (2009, October). KDKA a 21st Century e-learning Model. E-Learn 2009--World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education, Vancouver, Canada.
+
+BenMessaoud F. & Squires J. (2008, June). Exploring Virtual Worlds as a Method for Delivering Online Education. 2008 World Educational Media Conference, Vienna, Austria.
+
+BenMessaoud F. (2007, June). Rise of Intelligent Organization: Using BI Tools to build Intelligent Knowledge Capital. IEEE EIT 2007 International Conference, Chicago, Illinois.
+
+* Additional publications and presentations can be found via IUPUI ScholarWorks repository.
+		
+		
+Louie (Liugen) Zhu
+Louie Zhu received his Ph.D. degree in 2001 from University of Illinois at Urbana-Champaign. Since then, he has dedicated his career in undergraduate education and research. He is currently a senior lecturer of Informatics at the School of Informatics and Computing, IUPUI.
+Zhu is a big believer of active learning. Over the years, he has used various active learning methods in his courses to engage students and promote student participation. Zhu has given presentations at conferences focused on Scholarship of Teaching and Student Learning. In 2015, Zhu received Indiana University Trustees’ Teaching Award, which recognizes his positive impact on learning through the direct teaching of students and a sustained level of teaching excellence.
+
+Grants/Research Projects
+
+Title
+Granting Agency
+Role
+Amount
+Dates
+Empowering Informatics Diversity Enhanced Workforce
+National Science Foundation (NSF)
+CO-PI
+4,041,077
+2016 – 2021
+Enhancing the Informatics curriculum by bridging signature assignments and assessing learning outcomes of three required core courses
+Center for Teaching and Learning (CTL), IUPUI
+PI
+15,000
+2019 - 2020
+Reviewing, Revising and Implementing the Program-Level Outcomes for the B.S. in Informatics
+PRAC Committee, IUPUI
+PI
+5,000
+2017 
+Mosaic Active Learning Initiative
+Indiana University
+PI
+1,000
+2016 – 2017 
+Curriculum Enhancement Fellowship
+School of Informatics and Computing, IUPUI
+PI
+6,000
+2014
+
+SoTL publications and Presentations
+BenMessaoud F., Zhu L. (2022). FazBoard: an AI-Educational hybrid Teaching & Learning System. Proceedings of the Future Technologies Conference (SITE) 2022. SITE 2022, April 11-15, San Diego, California. 
+Liugen Zhu, Michele Hansen, and Mathew Palakal. Assessing Informatics Scholars’ Academic Success and Contributions of High-Impact Teaching/Co-curricular Practices. Oral presentation at the 39th Original Lilly Conference on College Teaching. Oxford, Ohio. November 18-20, 2021.
+Liugen Zhu, Joseph Defazio, Edgar Huang, and Sara Hook (2019). Impact of Attendance Policy Stringency on Class Attendance and Student Grade. Journal of Scholarship of Teaching and Learning, Vol. 19, No. 2, pp. 130-140.
+Liugen Zhu, Molly Morin, and Mathew Palakal (2019). Empowering Informatics Scholars for Success with High-Impact Teaching/Co-curricular Practices. Presented at the 20th Annual Midwest SoTL Conference, April 5, 2019, Indiana University South Bend, Indiana.
+Sara Hook and Liugen Zhu (2018): Revising Program-Level Learning Outcomes:  Methodology, Results and Lessons Learned. Presented at the 19th Annual Midwest Conference on the Scholarship of Teaching and Learning, Indiana University South Bend. April 6, 2018
+Sara Hook and Liugen Zhu (2017): Big and Small:  Active Learning in Online and Face-to-Face Courses.  Poster presented at the 18th Annual Midwest Scholarship of Teaching and Learning (SoTL). April 7, 2017. IU South Bend, Indiana.
+Sara Hook and Liugen Zhu (2016): Impact of SoTL on Online and Face-to-Face Courses. Presented at the 17th Annual Midwest Conference on the Scholarship of Teaching and Learning, Indiana University South Bend. April 1, 2016.
+Liugen Zhu, Joseph Defazio, Edgar Huang, and Sara Hook (2015): The Impact of Attendance and Participation on Undergraduate Student Performance in Face-to-Face and Online Courses. Presented at the 35th Annual International Lilly Conference on College Teaching. Oxford, OH. Nov. 19-22, 2015.
+Sara Hook and Liugen Zhu (2015): A Carrot or a Stick:  Enhancing Student Motivation through Accountability in Online and Face-to-Face Courses. Presented at the 16th Annual Midwest Conference on the Scholarship of Teaching and Learning, Indiana University South Bend. April 10, 2015.
+Liugen Zhu and Sara Hook (2014). GREAT Expectations: Promoting Active and Collaborative Learning in Online and Face-to-Face Courses. Presented at 2014 E.C. Moore Symposium, IUPUI. April 4, 2014.
+Liugen Zhu and Edgar Huang (2014). Pedagogical Approaches to Promoting Active Student Learning in Information Technology Courses. Presented at The Fifteen Annual Midwest Conference on the Scholarship of Teaching and Learning, Indiana University South Bend. April 11, 2014.
+Liugen Zhu and Sara Hook (2014). Looking Out and Looking In: Promoting Academic Success through Peer Review and Self-Reflection in Online and Face-to-Face Courses. Presented at the 34th Annual Lilly International Conference on College Teaching. Oxford, OH. November 20, 2014.  
+Sara Hook and Liugen Zhu (2014). Using Technology to Provide Multimodal Learning Opportunities and Enhance Student Engagement in Face-to-Face and Online Courses. Presented at the Association for Authentic, Experiential and Evidence-Based Learning (AAEEBL) 5th Annual Conference, Boston, MA. July 30, 2014.
+
+* Additional publications and presentations can be found via IUPUI ScholarWorks repository.
+
+Davide Bolchini
+Davide Bolchini is Full Professor and Chair in the Department of Human-Centered Computing at Indiana University School of Informatics and Computing at IUPUI, and Director of the Human-Computer Interaction (HCI) MS and PhD programs. His HCI research specializes in requirements modelling, user experience design methodologies, and interactive accessibility for the blind and visually impaired. His work generated more than 120 peer-reviewed publications in major international conferences and journals in the field. He received multiple research grants from the National Science Foundation (NSF) as PI and Co-PI, for over $3M+, and he is a two-time recipient of the prestigious Google Faculty Research Award.  His research has been continuously funded by the NSF since 2010. Davide Bolchini has been teaching several courses in the HCI graduate program including H541, H543, H561, and H624 and has significantly contributed to a substantive expansion of the curriculum capacity, external research funding and visibility, faculty growth, student enrollment, and academic programs in the Department since 2013.
+
+Grants/Research Projects (EXTERNAL GRANTS SELECTED)
+
+Title
+Granting Agency
+Role
+Amount
+Dates
+HCC: Small: Designing Autonomy Preserving Interactions in Intelligent Assistants for Older Adults
+National Science Foundation (NSF)
+
+Co-PI
+$498,904
+11/001/2021-10/31/2024
+CHS: Small: Manipulating Text in Screenless Environments
+National Science Foundation (NSF)
+
+PI
+$499,876
+10/1/2019-9/31/2022
+
+CHS: Small: Building Mutual Expertise for Physical Accessibility in Workplaces
+National Science Foundation (NSF)
+Co-PI
+$499,937
+8/1/2019-7/31/2022
+
+Navigation Principles for Entirely Auditory Keyboards
+Google Research Award
+PI
+$51,827
+03/05/2018-present
+CHS: Small: Designing Collaborative and Transparent Work Information Systems
+National Science Foundation (NSF)
+Co-PI
+$494,286
+
+09/01/2017-08/31/2020
+SCH: From Critique to Collaboration: A Fundamental Rethinking of Computerized Clinical Alerts
+
+With 1 Research Experience for Undergraduate (REU) Supplement, for $16,000 total.
+
+National Science Foundation (NSF)
+
+PI
+$589,572
+
+1/11/2013-10/31/2018
+Augmenting Screen Reader Navigation By Linkless Dialogues
+Google Research Award
+PI
+$44,252
+9/01/2013-08/31/2014
+HCC: Small: Navigating the Aural Web
+
+With 3 Research Experience for Undergraduate (REU) Supplements, for $48,000 total.
+National Science Foundation (NSF)
+PI
+					$424,311
+
+8/1/2010-7/31/2014
+ISE Pathways - Audemes, Metaphors and Aural Games: A Pathways Project to Make STEM Engaging for the Blind
+National Science Foundation (NSF)
+Co-PI
+$249,999
+8/1/2011-7/31/2013
+
+SoTL publications and Presentations
+
+Dr. Bolchini has over 120 peer-reviewed publications in the area of HCI research, listed in his full CV available here: https://dbolchin.pages.iu.edu/Bolchini_D_CV.pdf 
+
+* Additional publications and presentations can be found via IUPUI ScholarWorks repository.
+		
+		
+		
+Section 7. Letter(s) of Support (1-page maximum per letter, Davide)
+	A letter of support from each investigator’s Department Chair must be uploaded with your application. Your chair should indicate you have the time to perform the project and that this proposal represents original work that is not funded by another agency.
+	
+	

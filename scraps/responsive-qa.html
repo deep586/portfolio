@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body{margin:0;background:#2A2E35;font:12px system-ui;color:#fff}
+  #label{position:fixed;left:8px;top:6px;z-index:9;font:11px ui-monospace,monospace;letter-spacing:.08em;opacity:.8}
+  #stage{position:absolute;left:0;top:24px;transform-origin:0 0}
+  iframe{border:0;background:#fff;display:block}
+</style>
+</head>
+<body>
+<div id="label">–</div>
+<div id="stage"><iframe id="f" src="../Deep Patel Portfolio.dc.html"></iframe></div>
+<script>
+  const SIZES = {
+    xs:[360,780], phone:[390,844], big:[430,932], tab:[768,1024],
+    tabL:[1024,768], laptop:[1280,800], desk:[1440,900], wide:[1728,1000]
+  };
+  const f = document.getElementById('f'), stage = document.getElementById('stage'), label = document.getElementById('label');
+  window.setSize = (k, scale) => {
+    const [w,h] = SIZES[k];
+    f.style.width = w+'px'; f.style.height = h+'px';
+    const s = scale || Math.min(1, 900/w, 520/h);
+    stage.style.transform = 'scale('+s+')';
+    label.textContent = k+'  '+w+'×'+h+'  @'+s.toFixed(2);
+    return w+'x'+h;
+  };
+  window.go = (hash, y) => { try { f.contentWindow.location.hash = hash; setTimeout(()=>f.contentWindow.scrollTo(0, y||0), 260); } catch(e){} return hash; };
+  window.scrollF = (y) => { try { f.contentWindow.scrollTo(0, y); } catch(e){} return y; };
+  window.overflow = () => {
+    try {
+      const d = f.contentDocument, vw = d.documentElement.clientWidth, bad = [];
+      d.querySelectorAll('body *').forEach(el => {
+        const r = el.getBoundingClientRect();
+        if (r.width > 0 && (r.right > vw + 1.5 || r.left < -1.5)) {
+          const cs = getComputedStyle(el);
+          if (cs.position === 'fixed' || cs.visibility === 'hidden' || cs.display === 'none' || cs.overflow === 'hidden') return;
+          bad.push({ t: el.tagName.toLowerCase(), d: el.getAttribute('data-screen-label')||el.getAttribute('data-grid')||el.getAttribute('data-shell')||'', cls: (el.className||'').toString().slice(0,20), l: Math.round(r.left), r: Math.round(r.right), w: Math.round(r.width), txt: (el.textContent||'').trim().slice(0,34) });
+        }
+      });
+      const seen = new Set(); const out = [];
+      bad.forEach(b => { const k = b.t+b.l+b.r; if(!seen.has(k)){ seen.add(k); out.push(b);} });
+      return { vw, scrollW: d.documentElement.scrollWidth, count: bad.length, sample: out.slice(0,14) };
+    } catch(e){ return 'err '+e.message; }
+  };
+  window.tinyText = () => {
+    try {
+      const d = f.contentDocument, out = [];
+      d.querySelectorAll('body *').forEach(el => {
+        if (!el.children.length && el.textContent.trim().length > 2) {
+          const fs = parseFloat(getComputedStyle(el).fontSize);
+          if (fs && fs < 11) out.push({ fs: +fs.toFixed(1), t: el.textContent.trim().slice(0,28) });
+        }
+      });
+      return out.slice(0, 18);
+    } catch(e){ return 'err '+e.message; }
+  };
+  setSize('phone');
+</script>
+</body>
+</html>
